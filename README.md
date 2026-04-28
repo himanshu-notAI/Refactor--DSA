@@ -1,2 +1,2 @@
 # Refactor--DSA
-A place for al DSA problems
+A place for all DSA problems
